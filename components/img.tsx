@@ -3,7 +3,7 @@ import Image, { type ImageProps } from "next/image";
 /** Alt texts that are known copy-paste leftovers from the old site. */
 const BANNED_ALT = new Set(["kidana"]);
 
-type ImgProps = Omit<ImageProps, "alt"> & {
+export type ImgProps = Omit<ImageProps, "alt"> & {
   /**
    * Meaningful alt text, taken from data. Required.
    * Pass `decorative` (and alt="") only for purely decorative images.

@@ -46,6 +46,7 @@ export const DISTANCE = {
   heroDriftPercent: 15, // hero media drift on scroll-out
   imageScaleFrom: 1.15, // inner image scale during a clip-path reveal
   heroScaleFrom: 1.12,
+  pageEnter: 16,        // PageEnter rise (design-system 6.2)
 };
 
 /** ScrollTrigger defaults. */
@@ -61,6 +62,18 @@ export const MQ = {
   reduced: "(prefers-reduced-motion: reduce)",
   fine: "(hover: hover) and (pointer: fine)",   // magnetic buttons, custom cursor, hover effects
   desktop: "(min-width: 1024px)",                // pinned and horizontal scroll sections
+};
+
+/**
+ * Interaction magnitudes that the design system names but gives no number for.
+ * Added with the shell/primitives step so no component hardcodes them. Tune here only.
+ */
+export const INTERACTION = {
+  ruleGrow: 0.6,         // seconds: SectionHeader red bar grows 0 -> full width (design-system 6.2)
+  magneticStrength: 0.3, // fraction of the pointer's offset from the center applied as translate
+  marqueeSeconds: 40,    // default seconds for one full Marquee loop
+  swipePx: 60,           // horizontal pan distance that counts as a Lightbox swipe
+  heroSlideSeconds: 7,   // seconds each hero slide stays on screen (0 disables autoplay)
 };
 
 /** Hard rules enforced in code review. */

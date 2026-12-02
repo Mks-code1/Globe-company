@@ -1,19 +1,83 @@
 {
-  "meta": { "title": "", "titleTemplate": "", "description": "" },
-  "nav": { "home": "", "about": "", "services": "", "projects": "", "certificates": "", "contact": "", "menu": "" },
+  "meta": {
+    "title": "",
+    "titleTemplate": "",
+    "description": ""
+  },
+  "nav": {
+    "home": "",
+    "about": "",
+    "services": "",
+    "projects": "",
+    "certificates": "",
+    "contact": "",
+    "menu": "",
+    "skip": "",
+    "main": "",
+    "openMenu": "",
+    "closeMenu": ""
+  },
   "pages": {
-    "home": { "title": "" },
-    "about": { "title": "" },
-    "services": { "title": "" },
-    "projects": { "title": "" },
-    "project": { "title": "" },
-    "certificates": { "title": "" },
-    "contact": { "title": "" },
+    "home": {
+      "title": ""
+    },
+    "about": {
+      "title": ""
+    },
+    "services": {
+      "title": ""
+    },
+    "projects": {
+      "title": ""
+    },
+    "project": {
+      "title": ""
+    },
+    "certificates": {
+      "title": ""
+    },
+    "contact": {
+      "title": ""
+    },
     "stub": ""
   },
-  "notFound": { "title": "", "body": "", "back": "" },
+  "notFound": {
+    "title": "",
+    "body": "",
+    "back": ""
+  },
   "dev": {
     "primitivesTitle": "",
+    "intro": "",
+    "themeDark": "",
+    "themeLight": "",
+    "langEn": "",
+    "langAr": "",
+    "revealText": "",
+    "revealImage": "",
+    "parallax": "",
+    "marquee": "",
+    "magnetic": "",
+    "cursorLabel": "",
+    "sectionHeader": "",
+    "pageEnter": "",
+    "lightbox": "",
+    "buttons": "",
+    "dialog": "",
+    "accordion": "",
+    "sampleHeading": "",
+    "sampleBody": "",
+    "eyebrow": "",
+    "sectionTitle": "",
+    "sampleAlt": "",
+    "primary": "",
+    "secondary": "",
+    "link": "",
+    "pageEnterNote": "",
+    "marqueeItem": "",
+    "marqueeItem2": "",
+    "marqueeItem3": "",
+    "marqueeItem4": "",
     "openDialog": "",
     "closeDialog": "",
     "dialogTitle": "",
@@ -21,6 +85,62 @@
     "accordionQ1": "",
     "accordionA1": "",
     "accordionQ2": "",
-    "accordionA2": ""
+    "accordionA2": "",
+    "hoverMe": ""
+  },
+  "lang": {
+    "label": "",
+    "en": "",
+    "ar": "",
+    "nameEn": "",
+    "nameAr": ""
+  },
+  "cta": {
+    "view": "",
+    "contactUs": "",
+    "learnMore": ""
+  },
+  "footer": {
+    "address": "",
+    "navigate": "",
+    "follow": "",
+    "instagram": "",
+    "poBox": "",
+    "navLabel": ""
+  },
+  "lightbox": {
+    "title": "",
+    "close": "",
+    "previous": "",
+    "next": "",
+    "counter": "",
+    "open": ""
+  },
+  "home": {
+    "hero": {
+      "label": "",
+      "eyebrow": "",
+      "titleStart": "",
+      "titleAccent": "",
+      "explore": "",
+      "watch": "",
+      "scroll": "",
+      "previous": "",
+      "next": "",
+      "slide": "",
+      "videoTitle": "",
+      "videoSoon": "",
+      "videoClose": ""
+    },
+    "services": {
+      "eyebrow": "",
+      "title": "",
+      "trustedLine1": "",
+      "trustedLine2": "",
+      "steelBuildings": "",
+      "concreteStructures": "",
+      "steelDecorations": "",
+      "industrialProjects": ""
+    }
   }
 }

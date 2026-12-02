@@ -10,17 +10,35 @@
     "services": "Services",
     "projects": "Projects",
     "certificates": "Certificates",
-    "contact": "Contact Us",
-    "menu": "Menu"
+    "contact": "Contact",
+    "menu": "Menu",
+    "skip": "Skip to content",
+    "main": "Main navigation",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu"
   },
   "pages": {
-    "home": { "title": "Home" },
-    "about": { "title": "About Us" },
-    "services": { "title": "Services" },
-    "projects": { "title": "Projects" },
-    "project": { "title": "Project" },
-    "certificates": { "title": "Certificates" },
-    "contact": { "title": "Contact Us" },
+    "home": {
+      "title": "Home"
+    },
+    "about": {
+      "title": "About Us"
+    },
+    "services": {
+      "title": "Services"
+    },
+    "projects": {
+      "title": "Projects"
+    },
+    "project": {
+      "title": "Project"
+    },
+    "certificates": {
+      "title": "Certificates"
+    },
+    "contact": {
+      "title": "Contact Us"
+    },
     "stub": "This page is a placeholder. Content arrives in a later step."
   },
   "notFound": {
@@ -30,6 +48,36 @@
   },
   "dev": {
     "primitivesTitle": "Primitives (dev only)",
+    "intro": "Every primitive in dark and light, English and Arabic. Removed in Prompt 08.",
+    "themeDark": "Dark theme",
+    "themeLight": "Light theme",
+    "langEn": "English (LTR)",
+    "langAr": "Arabic (RTL)",
+    "revealText": "RevealText",
+    "revealImage": "RevealImage",
+    "parallax": "Parallax",
+    "marquee": "Marquee",
+    "magnetic": "MagneticButton",
+    "cursorLabel": "CursorLabel",
+    "sectionHeader": "SectionHeader",
+    "pageEnter": "PageEnter",
+    "lightbox": "Lightbox",
+    "buttons": "Button",
+    "dialog": "Dialog",
+    "accordion": "Accordion",
+    "sampleHeading": "Building Your Vision, where Dreams Turn into Structures.",
+    "sampleBody": "Steel, concrete and cladding, delivered with precision across the Kingdom.",
+    "eyebrow": "Our Work",
+    "sectionTitle": "Selected projects",
+    "sampleAlt": "Sample placeholder image used by the dev harness",
+    "primary": "Primary",
+    "secondary": "Secondary",
+    "link": "Link",
+    "pageEnterNote": "PageEnter runs on every route change (app/[locale]/template.tsx). Navigate to another page to see it.",
+    "marqueeItem": "Steel",
+    "marqueeItem2": "Concrete",
+    "marqueeItem3": "Cladding",
+    "marqueeItem4": "Aluminum",
     "openDialog": "Open dialog",
     "closeDialog": "Close",
     "dialogTitle": "Dialog primitive",
@@ -37,6 +85,62 @@
     "accordionQ1": "What is this page for?",
     "accordionA1": "A quick visual check of the shared primitives. It is not available in production.",
     "accordionQ2": "Where do the styles come from?",
-    "accordionA2": "Only from tokens.css: no extra colors, radii, shadows or gradients."
+    "accordionA2": "Only from tokens.css: no extra colors, radii, shadows or gradients.",
+    "hoverMe": "Hover the image (fine pointer)"
+  },
+  "lang": {
+    "label": "Language",
+    "en": "EN",
+    "ar": "AR",
+    "nameEn": "English",
+    "nameAr": "العربية"
+  },
+  "cta": {
+    "view": "View",
+    "contactUs": "Contact Us",
+    "learnMore": "Learn more"
+  },
+  "footer": {
+    "address": "Address",
+    "navigate": "Navigate",
+    "follow": "Follow us",
+    "instagram": "Instagram",
+    "poBox": "P.O. Box",
+    "navLabel": "Footer navigation"
+  },
+  "lightbox": {
+    "title": "Image gallery",
+    "close": "Close",
+    "previous": "Previous image",
+    "next": "Next image",
+    "counter": "{current} / {total}",
+    "open": "Open image"
+  },
+  "home": {
+    "hero": {
+      "label": "Featured projects",
+      "eyebrow": "Building a Stronger Tomorrow",
+      "titleStart": "Building Your Vision, where Dreams Turn into",
+      "titleAccent": "Structures.",
+      "explore": "Explore Our Projects",
+      "watch": "Watch Our Work",
+      "scroll": "Scroll Down",
+      "previous": "Previous slide",
+      "next": "Next slide",
+      "slide": "Slide {current} of {total}",
+      "videoTitle": "Our work",
+      "videoSoon": "The company film is coming soon.",
+      "videoClose": "Close"
+    },
+    "services": {
+      "eyebrow": "Our Services",
+      "title": "Comprehensive Construction Solutions",
+      "trustedLine1": "Trusted Partner",
+      "trustedLine2": "in Building Excellence",
+      "steelBuildings": "Steel Buildings",
+      "concreteStructures": "Concrete Structures",
+      "steelDecorations": "Steel Decorations",
+      "industrialProjects": "Industrial Projects"
+    }
   }
 }

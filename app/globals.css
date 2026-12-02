@@ -2,3 +2,54 @@
 @import "./tokens.css";
 /* Lenis' functional CSS (needed so lenis.stop() / start() actually lock and unlock scrolling). */
 @import "lenis/dist/lenis.css";
+
+/* ---------- Marquee (components/motion/marquee.tsx) ---------- */
+.marquee {
+  --marquee-sign: 1;
+  display: flex;
+  overflow: hidden;
+}
+[dir="rtl"] .marquee { --marquee-sign: -1; }
+
+.marquee-group {
+  display: flex;
+  flex: none;
+  min-width: 100%;
+  align-items: center;
+  justify-content: space-around;
+  gap: calc(var(--spacing) * 12);
+  padding-inline-end: calc(var(--spacing) * 12);
+  animation: marquee-scroll var(--marquee-duration, 40s) linear infinite;
+}
+
+@keyframes marquee-scroll {
+  to { transform: translateX(calc(var(--marquee-sign) * -100%)); }
+}
+
+@media (hover: hover) {
+  .marquee:hover .marquee-group { animation-play-state: paused; }
+}
+.marquee:focus-within .marquee-group { animation-play-state: paused; }
+
+/* Reduced motion: no loop, a static wrapped grid, and only one copy of the items. */
+@media (prefers-reduced-motion: reduce) {
+  .marquee { display: block; }
+  .marquee-group {
+    animation: none;
+    min-width: 0;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    padding-inline-end: 0;
+  }
+  .marquee-group[aria-hidden="true"] { display: none; }
+}
+
+/* ---------- Hero: scroll indicator (components/home/hero.tsx) ---------- */
+@keyframes scroll-wheel {
+  0%, 20% { transform: translateY(0); opacity: 1; }
+  80%, 100% { transform: translateY(0.5rem); opacity: 0; }
+}
+.scroll-wheel { animation: scroll-wheel 1.8s var(--ease-expo) infinite; }
+@media (prefers-reduced-motion: reduce) {
+  .scroll-wheel { animation: none; }
+}

@@ -1,0 +1,52 @@
+{
+  "hero": {
+    "slides": [
+      {
+        "src": "/images/hero/hero-temp.jpg",
+        "alt": "Illuminated multi-level grandstand beside a night race track, with a lit tower behind it",
+        "objectPosition": "50% 38%"
+      },
+      {
+        "src": "/images/hero/hero-temp.jpg",
+        "alt": "Illuminated multi-level grandstand beside a night race track, with a lit tower behind it",
+        "objectPosition": "50% 12%"
+      },
+      {
+        "src": "/images/hero/hero-temp.jpg",
+        "alt": "Illuminated multi-level grandstand beside a night race track, with a lit tower behind it",
+        "objectPosition": "50% 62%"
+      },
+      {
+        "src": "/images/hero/hero-temp.jpg",
+        "alt": "Illuminated multi-level grandstand beside a night race track, with a lit tower behind it",
+        "objectPosition": "50% 88%"
+      }
+    ]
+  },
+  "services": [
+    {
+      "key": "steelBuildings",
+      "icon": "/images/icons/temp-steel-buildings.png",
+      "width": 192,
+      "height": 147
+    },
+    {
+      "key": "concreteStructures",
+      "icon": "/images/icons/temp-concrete-structures.png",
+      "width": 183,
+      "height": 144
+    },
+    {
+      "key": "steelDecorations",
+      "icon": "/images/icons/temp-steel-decorations.png",
+      "width": 186,
+      "height": 144
+    },
+    {
+      "key": "industrialProjects",
+      "icon": "/images/icons/temp-industrial-projects.png",
+      "width": 189,
+      "height": 150
+    }
+  ]
+}

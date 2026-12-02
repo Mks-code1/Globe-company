@@ -105,3 +105,32 @@ export const siteSchema = z.object({
   ),
 });
 export type Site = z.infer<typeof siteSchema>;
+
+/**
+ * Home page media. Every file under /images/hero/ and /images/icons/temp-* is a TEMPORARY stand-in
+ * cut from the approved mockup; swap the `src` values for Globe's real project photos and icons.
+ * `video` is optional: without it the "Watch Our Work" button opens a "coming soon" dialog.
+ */
+export const homeSchema = z.object({
+  hero: z.object({
+    slides: z
+      .array(
+        z.object({
+          src: z.string().min(1),
+          alt: z.string().min(1),
+          objectPosition: z.string().optional(),
+        }),
+      )
+      .min(1),
+    video: z.object({ src: z.string().min(1), poster: z.string().optional() }).optional(),
+  }),
+  services: z.array(
+    z.object({
+      key: z.enum(["steelBuildings", "concreteStructures", "steelDecorations", "industrialProjects"]),
+      icon: z.string().min(1),
+      width: z.number().int().positive(),
+      height: z.number().int().positive(),
+    }),
+  ),
+});
+export type Home = z.infer<typeof homeSchema>;

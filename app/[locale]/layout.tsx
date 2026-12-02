@@ -2,6 +2,9 @@ import type { Metadata } from "next";
 import { NextIntlClientProvider } from "next-intl";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { Providers } from "@/components/providers";
+import { Footer } from "@/components/shell/footer";
+import { Header } from "@/components/shell/header";
+import { SkipLink } from "@/components/shell/skip-link";
 import { requireLocale } from "@/i18n/params";
 import { dirOf, routing } from "@/i18n/routing";
 import { fontVariables } from "@/lib/fonts";
@@ -38,11 +41,17 @@ export default async function LocaleLayout({ children, params }: LayoutProps<"/[
       suppressHydrationWarning
     >
       <head>
+        {/* Runs before first paint: sets html[data-motion="ok"] (unless reduced motion) + 4 s failsafe. */}
         <script dangerouslySetInnerHTML={{ __html: noFlashScript }} />
       </head>
       <body>
         <NextIntlClientProvider>
-          <Providers>{children}</Providers>
+          <Providers>
+            <SkipLink />
+            <Header />
+            {children}
+            <Footer />
+          </Providers>
         </NextIntlClientProvider>
       </body>
     </html>
